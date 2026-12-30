@@ -4,44 +4,77 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Portfolio</title>
-  <meta name="description" content="Portfolio profesional Faqihudin Ghilbani Akhmad — Fresh Graduate Teknik Informatika Telkom University. Fokus pada Web Development dan Data Science.">
+  <title>Faqihudin Ghilbani Akhmad — Web Developer &amp; Data Science</title>
+  <meta name="description" content="Portofolio Faqihudin Ghilbani Akhmad, Fresh Graduate Teknik Informatika Telkom University. Fokus pada Web Development dan Data Science.">
   <meta name="author" content="Faqihudin Ghilbani Akhmad">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="canonical" href="https://website-portofolio-eosin.vercel.app/">
 
   <!-- Open Graph / Meta Sosial -->
-  <meta property="og:title" content="Faqihudin Ghilbani Akhmad — Portfolio">
-  <meta property="og:description" content="Fresh Graduate Teknik Informatika | Fokus Data Scientist & Web Development.">
+  <meta property="og:title" content="Faqihudin Ghilbani Akhmad — Web Developer &amp; Data Science">
+  <meta property="og:description" content="Fresh Graduate Teknik Informatika Telkom University. Fokus pada Web Development dan Data Science.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/Formal.png">
+  <meta property="og:url" content="https://website-portofolio-eosin.vercel.app/">
+  <meta property="og:image" content="https://website-portofolio-eosin.vercel.app/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Faqihudin Ghilbani Akhmad — Web Developer &amp; Data Science">
+  <meta name="twitter:description" content="Fresh Graduate Teknik Informatika Telkom University. Fokus pada Web Development dan Data Science.">
+  <meta name="twitter:image" content="https://website-portofolio-eosin.vercel.app/assets/og-cover.jpg">
 
-  <!-- Google Fonts: Fraunces (Editorial Serif) & Inter (Clean Sans) -->
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts: Fraunces (Editorial Serif), Inter (Sans), JetBrains Mono (Meta) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Faqihudin Ghilbani Akhmad",
+    "url": "https://website-portofolio-eosin.vercel.app/",
+    "jobTitle": "Web Developer & Data Science Enthusiast",
+    "alumniOf": "Telkom University",
+    "address": { "@type": "PostalAddress", "addressLocality": "Karawang", "addressRegion": "Jawa Barat", "addressCountry": "ID" },
+    "email": "mailto:gilbani907@gmail.com",
+    "sameAs": ["https://github.com/Gilban907", "https://www.linkedin.com/in/ghilbani"]
+  }
+  </script>
 </head>
 <body>
+
+  <a href="#main" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
 
   <!-- =========================================================
        1. NAVBAR
        ========================================================= -->
   <header class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="#hero" class="nav-brand">Faqihudin Ghilbani A.</a>
+      <a href="#hero" class="nav-brand">
+        <span class="brand-mark" aria-hidden="true">FG</span>
+        <span class="brand-text">Faqihudin Ghilbani<span class="brand-dot">.</span></span>
+      </a>
 
-      <!-- Desktop Navigation Links -->
       <nav class="nav-menu" id="nav-menu" aria-label="Navigasi Utama">
         <ul class="nav-list">
-          <li><a href="#tentang" class="nav-link">Tentang</a></li>
-          <li><a href="#project" class="nav-link">Project</a></li>
-          <li><a href="#pengalaman" class="nav-link">Pengalaman</a></li>
-          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+          <li><a href="#tentang" class="nav-link"><span class="nav-num" aria-hidden="true">01</span>Tentang</a></li>
+          <li><a href="#project" class="nav-link"><span class="nav-num" aria-hidden="true">02</span>Project</a></li>
+          <li><a href="#pengalaman" class="nav-link"><span class="nav-num" aria-hidden="true">03</span>Pengalaman</a></li>
+          <li><a href="#kontak" class="nav-link"><span class="nav-num" aria-hidden="true">04</span>Kontak</a></li>
+          <li><a href="ai-projects.html" class="nav-link nav-link-ai">AI Project</a></li>
         </ul>
+        <a href="#kontak" class="btn btn-primary btn-sm nav-cta">Hubungi Saya</a>
       </nav>
 
-      <!-- Hamburger Button (Mobile) -->
       <button class="hamburger" id="hamburger-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-menu">
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
@@ -50,69 +83,158 @@
     </div>
   </header>
 
+  <main id="main">
+
   <!-- =========================================================
        2. HERO SECTION
        ========================================================= -->
   <section class="hero-section" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="hero-glow hero-glow-1"></span>
+      <span class="hero-glow hero-glow-2"></span>
+      <span class="hero-grid-lines"></span>
+    </div>
+
     <div class="container hero-container">
       <div class="hero-content">
-        <p class="hero-role-label">Fresh Graduate Teknik Informatika | Fokus Data Scientist &amp; Web Development</p>
-        <h1 class="hero-title">Faqihudin Ghilbani Akhmad</h1>
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Portofolio — 2026</p>
+        <h1 class="hero-title">
+          Faqihudin<br>
+          Ghilbani <em>Akhmad</em>
+        </h1>
+        <p class="hero-role-label">Fresh Graduate Teknik Informatika <span class="sep" aria-hidden="true">/</span> Fokus Data Scientist &amp; Web Development</p>
         <p class="hero-summary">
           Berfokus pada pengembangan aplikasi web modern dan rekayasa data untuk menghadirkan solusi digital yang aplikatif, efisien, serta teruji secara fungsional.
         </p>
-        
+
         <div class="hero-actions">
-          <a href="#project" class="btn btn-primary">Lihat Project</a>
-          <a href="cv/CV-Faqihudin-Ghilbani-Akhmad.pdf" download="CV-Faqihudin-Ghilbani-Akhmad.pdf" class="btn btn-secondary">Download CV</a>
+          <a href="#project" class="btn btn-primary">
+            Lihat Project
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="cv/CV-Faqihudin-Ghilbani-Akhmad.pdf" download="CV-Faqihudin-Ghilbani-Akhmad" class="btn btn-secondary">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path><path d="M12 15V3"></path>
+            </svg>
+            Download CV
+          </a>
+          <a href="cv/CV Eng-Faqihudin-Ghilbani-Akhmad.pdf" download="CV-Eng-Faqihudin-Ghilbani-Akhmad" class="hero-cv-en">CV English <span aria-hidden="true">↓</span></a>
         </div>
 
-        <div class="hero-meta">
-          <span class="meta-item">
+        <ul class="hero-meta">
+          <li class="meta-item">
             <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
               <circle cx="12" cy="10" r="3"></circle>
             </svg>
             Karawang, Jawa Barat
-          </span>
-          <span class="meta-divider">•</span>
-          <span class="meta-item status-available">
-            <span class="status-dot"></span>
+          </li>
+          <li class="meta-item status-available">
+            <span class="status-dot" aria-hidden="true"></span>
             Terbuka untuk Magang / Full-time
-          </span>
-        </div>
+          </li>
+        </ul>
       </div>
 
       <div class="hero-visual">
-        <div class="hero-image-wrapper">
-          <img src="assets/Formal.png" alt="Foto Formal Faqihudin Ghilbani Akhmad" class="hero-image" width="400" height="480">
+        <div class="hero-frame">
+          <span class="hero-frame-backdrop" aria-hidden="true"></span>
+          <div class="hero-image-wrapper">
+            <img src="assets/formal.webp" alt="Foto formal Faqihudin Ghilbani Akhmad" class="hero-image" width="900" height="1200" fetchpriority="high">
+          </div>
+          <div class="hero-badge hero-badge-top">
+            <span class="badge-kicker">Pendidikan</span>
+            <span class="badge-value">S1 Teknik Informatika</span>
+            <span class="badge-sub">Telkom University</span>
+          </div>
+          <div class="hero-badge hero-badge-bottom">
+            <span class="badge-kicker">IPK</span>
+            <span class="badge-value badge-value-lg">3.45<span class="badge-max">/4.00</span></span>
+          </div>
         </div>
       </div>
+    </div>
+
+    <div class="container">
+      <dl class="hero-stats">
+        <div class="stat-item">
+          <dt class="stat-label">Project Pilihan</dt>
+          <dd class="stat-value"><span data-count="4">4</span><span class="stat-plus" aria-hidden="true">+</span></dd>
+        </div>
+        <div class="stat-item">
+          <dt class="stat-label">Eksperimen AI</dt>
+          <dd class="stat-value"><span data-count="3">3</span></dd>
+        </div>
+        <div class="stat-item">
+          <dt class="stat-label">Akurasi Model</dt>
+          <dd class="stat-value"><span data-count="90">90</span><span class="stat-plus">%</span></dd>
+        </div>
+        <div class="stat-item">
+          <dt class="stat-label">Responden Uji Usability</dt>
+          <dd class="stat-value"><span data-count="19">19</span></dd>
+        </div>
+      </dl>
     </div>
   </section>
 
   <!-- =========================================================
+       MARQUEE TECH STACK
+       ========================================================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Laravel</span><i>✦</i><span>PHP</span><i>✦</i><span>MySQL</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Python</span><i>✦</i><span>Flutter</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>Bootstrap</span><i>✦</i><span>Git</span><i>✦</i><span>Data Science</span><i>✦</i>
+      <span>Laravel</span><i>✦</i><span>PHP</span><i>✦</i><span>MySQL</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Python</span><i>✦</i><span>Flutter</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>Bootstrap</span><i>✦</i><span>Git</span><i>✦</i><span>Data Science</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- =========================================================
        3. TENTANG SAYA SECTION
        ========================================================= -->
-  <section class="section tentang-section" id="tentang">
+  <section class="section about-section" id="tentang">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Profil</span>
-        <h2 class="section-title">Tentang Saya</h2>
-      </div>
-
-      <div class="tentang-grid">
-        <div class="tentang-photo-col">
-          <div class="tentang-image-wrapper">
-            <img src="assets/Formal.png" alt="Faqihudin Ghilbani Akhmad" class="tentang-image" loading="lazy">
-          </div>
+      <header class="section-head">
+        <span class="section-index" aria-hidden="true">01</span>
+        <div class="section-head-text">
+          <span class="section-tag">Profil</span>
+          <h2 class="section-title">Tentang Saya</h2>
         </div>
+      </header>
 
-        <div class="tentang-text-col">
-          <div class="tentang-bio">
-            <p>
-              Lulusan Teknik Informatika dari Telkom University dengan fokus utama pada pengembangan web modern dan analisis data. Berpengalaman dalam merancang sistem berbasis web serta eksplorasi data science untuk menghasilkan solusi digital yang aplikatif dan efisien. Saat ini aktif mencari kesempatan magang maupun posisi kerja full-time di bidang Web Development dan Data Science.
-            </p>
+      <div class="about-grid">
+        <figure class="about-figure">
+          <div class="about-image-wrapper">
+            <img src="assets/formal.webp" alt="Faqihudin Ghilbani Akhmad" class="about-image" width="900" height="1200" loading="lazy">
+          </div>
+          <figcaption class="about-caption">
+            <span class="caption-label">Pendidikan</span>
+            <strong>S1 Teknik Informatika</strong>
+            <span>Telkom University · Lulus 2026 · IPK 3.45</span>
+          </figcaption>
+        </figure>
+
+        <div class="about-body">
+          <p class="about-lead">
+            Lulusan Teknik Informatika dari Telkom University dengan fokus utama pada pengembangan web modern dan analisis data.
+          </p>
+          <p>
+            Berpengalaman dalam merancang sistem berbasis web serta eksplorasi data science untuk menghasilkan solusi digital yang aplikatif dan efisien. Saat ini aktif mencari kesempatan magang maupun posisi kerja full-time di bidang Web Development dan Data Science.
+          </p>
+
+          <div class="about-facts">
+            <div class="fact-card">
+              <span class="fact-label">Lokasi</span>
+              <span class="fact-value">Karawang, Jawa Barat</span>
+            </div>
+            <div class="fact-card">
+              <span class="fact-label">Fokus</span>
+              <span class="fact-value">Web Development &amp; Data Science</span>
+            </div>
+            <div class="fact-card">
+              <span class="fact-label">Ketersediaan</span>
+              <span class="fact-value">Magang / Full-time</span>
+            </div>
           </div>
 
           <div class="skills-block">
@@ -139,20 +261,32 @@
        ========================================================= -->
   <section class="section project-section" id="project">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Portofolio</span>
-        <h2 class="section-title">Project Pilihan</h2>
-      </div>
+      <header class="section-head">
+        <span class="section-index" aria-hidden="true">02</span>
+        <div class="section-head-text">
+          <span class="section-tag">Portofolio</span>
+          <h2 class="section-title">Project Pilihan</h2>
+          <p class="section-intro">Empat studi kasus nyata — dari pemetaan masalah, solusi yang dibangun, hingga hasil yang terukur.</p>
+        </div>
+      </header>
 
       <div class="project-grid">
         <!-- Project 1 -->
         <article class="project-card">
           <div class="project-media">
-            <img src="assets/project booket.jpg" alt="Preview Project Sistem Informasi POS & Inventaris" class="project-image" loading="lazy">
+            <img src="assets/project-booket.webp" alt="Preview Project Sistem Informasi Manajemen Even &amp; Pemesanan Tiket (Booket)" class="project-image" width="1200" height="853" loading="lazy">
+            <span class="project-index" aria-hidden="true">01</span>
+            <span class="project-badge">Web &amp; Mobile App</span>
           </div>
           <div class="project-body">
             <h3 class="project-title">Sistem Informasi Manajemen Even &amp; Pemesanan Tiket (Booket)</h3>
-            
+
+            <ul class="project-highlights" aria-label="Poin utama">
+              <li>Web + Mobile</li>
+              <li>E-Ticket &amp; E-Wallet</li>
+              <li>Dashboard Penjualan</li>
+            </ul>
+
             <div class="project-details">
               <div class="detail-row">
                 <span class="detail-label">Masalah</span>
@@ -161,7 +295,7 @@
 
               <div class="detail-row">
                 <span class="detail-label">Solusi Yang Saya Buat</span>
-                <p class="detail-text">Membangun platform pemesanan dan penjualan tiket event online berbasis web dan aplikasi mobile bernama "Booket", yang dilengkapi fitur pencarian dan filter event, pembayaran digital (e-wallet), e-ticket dengan kode pemesanan, notifikasi pengingat, serta dasbor statiktik penjualan bagi penyelenggara.</p>
+                <p class="detail-text">Membangun platform pemesanan dan penjualan tiket event online berbasis web dan aplikasi mobile bernama "Booket", yang dilengkapi fitur pencarian dan filter event, pembayaran digital (e-wallet), e-ticket dengan kode pemesanan, notifikasi pengingat, serta dasbor statistik penjualan bagi penyelenggara.</p>
               </div>
 
               <div class="detail-row">
@@ -173,7 +307,7 @@
             <div class="project-tech">
               <span class="tech-tag">Flutter</span>
               <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">Node,js</span>
+              <span class="tech-tag">Node.js</span>
               <span class="tech-tag">Laravel</span>
             </div>
           </div>
@@ -182,11 +316,19 @@
         <!-- Project 2 -->
         <article class="project-card">
           <div class="project-media">
-            <img src="assets/dashboardKP.png" alt="Preview Project Analisis Sentimen & Visualisasi Data" class="project-image" loading="lazy">
+            <img src="assets/dashboard-kp.webp" alt="Preview Project Analisis Sentimen &amp; Visualisasi Data" class="project-image" width="1400" height="787" loading="lazy">
+            <span class="project-index" aria-hidden="true">02</span>
+            <span class="project-badge">UI/UX &amp; Web App</span>
           </div>
           <div class="project-body">
             <h3 class="project-title">Pengembangan UI/UX Sistem Penilaian Karyawan</h3>
-            
+
+            <ul class="project-highlights" aria-label="Poin utama">
+              <li>Dashboard Ringkasan</li>
+              <li>Form Terstruktur</li>
+              <li>Perangkingan</li>
+            </ul>
+
             <div class="project-details">
               <div class="detail-row">
                 <span class="detail-label">Masalah</span>
@@ -215,11 +357,19 @@
         <!-- Project 3 -->
         <article class="project-card">
           <div class="project-media">
-            <img src="assets/el-cloth.jpeg" alt="Preview Project Sistem Penilaian Kinerja Karyawan" class="project-image" loading="lazy">
+            <img src="assets/el-cloth.webp" alt="Preview Project Pengujian Aplikasi Mobile El-Cloth" class="project-image" width="1400" height="781" loading="lazy">
+            <span class="project-index" aria-hidden="true">03</span>
+            <span class="project-badge">Software Testing</span>
           </div>
           <div class="project-body">
             <h3 class="project-title">Pengujian Aplikasi Mobile El-Cloth</h3>
-            
+
+            <ul class="project-highlights" aria-label="Poin utama">
+              <li>Blackbox &amp; Whitebox</li>
+              <li>19 Responden</li>
+              <li>MOBSF</li>
+            </ul>
+
             <div class="project-details">
               <div class="detail-row">
                 <span class="detail-label">Masalah</span>
@@ -245,7 +395,69 @@
             </div>
           </div>
         </article>
+
+        <!-- Project 4 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/web-katarak.webp" alt="Preview Website Skrining Awal Penyakit Mata Katarak" class="project-image" width="1400" height="685" loading="lazy">
+            <span class="project-index" aria-hidden="true">04</span>
+            <span class="project-badge">Web App &amp; Decision Support</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Rancang Bangun Website Skrining Awal Penyakit Mata Katarak</h3>
+
+            <ul class="project-highlights" aria-label="Poin utama">
+              <li>Akurasi 90%</li>
+              <li>Dempster-Shafer</li>
+              <li>13 Skenario Valid</li>
+            </ul>
+
+            <div class="project-details">
+              <div class="detail-row">
+                <span class="detail-label">Masalah</span>
+                <p class="detail-text">Keterbatasan akses layanan spesialis mata dan minimnya sarana deteksi mandiri membuat risiko katarak sering terlambat dikenali, sehingga penanganan dini menjadi kurang optimal.</p>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Solusi Yang Saya Buat</span>
+                <p class="detail-text">Merancang dan membangun website skrining awal katarak berbasis Laravel dan MySQL dengan pendekatan Dempster-Shafer untuk mengolah input gejala, usia, dan tajam penglihatan menjadi klasifikasi tingkat risiko (Rendah, Sedang, Tinggi), dilengkapi halaman hasil dengan grafik serta dasbor riwayat admin.</p>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Hasil / Dampak</span>
+                <p class="detail-text">Seluruh 13 skenario black box testing berjalan valid dan pengujian akurasi pada 30 data rekam medis RSKM Purwokerto mencapai akurasi 90,0%, presisi 93,3%, dan recall 87,5% sebagai alat bantu skrining awal.</p>
+              </div>
+            </div>
+
+            <div class="project-tech">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">Chart.js</span>
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Tailwind CSS</span>
+            </div>
+          </div>
+        </article>
       </div>
+
+      <!-- CTA menuju halaman AI Project -->
+      <a href="ai-projects.html" class="ai-band">
+        <div class="ai-band-copy">
+          <span class="ai-band-label">Eksperimen AI</span>
+          <h3 class="ai-band-title">AI Project — Tiga Karya Interaktif di Browser</h3>
+          <p class="ai-band-desc">Lukisan cat minyak prosedural dan dua diorama voxel 3D yang dibuat dengan bantuan AI dan berjalan langsung di browser.</p>
+          <span class="ai-band-link">Jelajahi AI Project
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </span>
+        </div>
+        <div class="ai-band-thumbs" aria-hidden="true">
+          <figure><img src="assets/ai-alpenglow.webp" alt="" width="1200" height="800" loading="lazy"><figcaption>Alpenglow</figcaption></figure>
+          <figure><img src="assets/ai-hirosaki-castle.webp" alt="" width="1200" height="750" loading="lazy"><figcaption>Hirosaki</figcaption></figure>
+          <figure><img src="assets/ai-tideward.webp" alt="" width="1200" height="750" loading="lazy"><figcaption>Tideward</figcaption></figure>
+        </div>
+      </a>
     </div>
   </section>
 
@@ -254,73 +466,79 @@
        ========================================================= -->
   <section class="section timeline-section" id="pengalaman">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Riwayat</span>
-        <h2 class="section-title">Pengalaman &amp; Pendidikan</h2>
-      </div>
+      <header class="section-head">
+        <span class="section-index" aria-hidden="true">03</span>
+        <div class="section-head-text">
+          <span class="section-tag">Riwayat</span>
+          <h2 class="section-title">Pengalaman &amp; Pendidikan</h2>
+        </div>
+      </header>
 
-      <div class="timeline-container">
+      <ol class="timeline">
         <!-- Item 1: Pengalaman BPS -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
+        <li class="timeline-item">
           <div class="timeline-content">
             <div class="timeline-header">
+              <span class="timeline-kind">Pengalaman</span>
               <h3 class="timeline-role">Magang IT &amp; Pengolahan Data</h3>
-              <span class="timeline-date">Badan Pusat Statistik (BPS) Cilacap</span>
+              <p class="timeline-org">Badan Pusat Statistik (BPS) Cilacap</p>
             </div>
             <p class="timeline-description">
               Bertanggung jawab dalam proses validasi, pembersihan data mentah, serta digitalisasi rekapitulasi hasil survei lapangan untuk mendukung akurasi dan kecepatan pelaporan statistik sektoral.
             </p>
           </div>
-        </div>
+        </li>
 
         <!-- Item 2: Pengalaman Proyek UI/UX -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
+        <li class="timeline-item">
           <div class="timeline-content">
             <div class="timeline-header">
+              <span class="timeline-kind">Proyek</span>
               <h3 class="timeline-role">UI/UX Designer &amp; Web Developer</h3>
-              <span class="timeline-date">Proyek Sistem Penilaian Kinerja Karyawan</span>
+              <p class="timeline-org">Proyek Sistem Penilaian Kinerja Karyawan</p>
             </div>
             <p class="timeline-description">
               Merancang wireframe, user flow, dan prototipe interaktif pada Figma untuk sistem penilaian performa karyawan, dilanjutkan dengan implementasi frontend berbasis web responsif yang ramah pengguna.
             </p>
           </div>
-        </div>
+        </li>
 
         <!-- Item 3: Pendidikan Telkom University -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
+        <li class="timeline-item">
           <div class="timeline-content">
             <div class="timeline-header">
+              <span class="timeline-kind">Pendidikan</span>
               <h3 class="timeline-role">S1 Teknik Informatika</h3>
-              <span class="timeline-date">Telkom University — Lulus 2026</span>
+              <p class="timeline-org">Telkom University — Lulus 2026 · IPK 3.45</p>
             </div>
             <p class="timeline-description">
-              <strong>IPK 3.45</strong>. Memperdalam kompetensi dalam algoritma pemrograman, rekayasa perangkat lunak, sistem basis data, pemrograman web berorientasi objek, serta teknik eksplorasi data science.
+              Memperdalam kompetensi dalam algoritma pemrograman, rekayasa perangkat lunak, sistem basis data, pemrograman web berorientasi objek, serta teknik eksplorasi data science.
             </p>
           </div>
-        </div>
-      </div>
+        </li>
+      </ol>
     </div>
   </section>
 
   <!-- =========================================================
        6. KONTAK & FOOTER
        ========================================================= -->
-  <section class="section kontak-section" id="kontak">
+  <section class="section contact-section" id="kontak">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Komunikasi</span>
-        <h2 class="section-title">Kontak</h2>
-        <p class="section-intro">Tertarik berkolaborasi atau mendiskusikan peluang kerja? Silakan hubungi saya melalui form di bawah atau saluran komunikasi langsung.</p>
-      </div>
+      <header class="section-head section-head-light">
+        <span class="section-index" aria-hidden="true">04</span>
+        <div class="section-head-text">
+          <span class="section-tag">Komunikasi</span>
+          <h2 class="section-title">Kontak</h2>
+          <p class="section-intro">Tertarik berkolaborasi atau mendiskusikan peluang kerja? Silakan hubungi saya melalui form di bawah atau saluran komunikasi langsung.</p>
+        </div>
+      </header>
 
-      <div class="kontak-grid">
+      <div class="contact-grid">
         <!-- Direct Contact Channels -->
-        <div class="kontak-info">
-          <h3 class="kontak-info-title">Saluran Langsung</h3>
-          
+        <div class="contact-info">
+          <h3 class="contact-info-title">Saluran Langsung</h3>
+
           <ul class="contact-channels">
             <li>
               <a href="mailto:gilbani907@gmail.com" class="channel-link">
@@ -334,6 +552,9 @@
                   <span class="channel-label">Email</span>
                   <span class="channel-value">gilbani907@gmail.com</span>
                 </div>
+                <svg class="channel-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path><path d="M7 7h10v10"></path>
+                </svg>
               </a>
             </li>
 
@@ -348,6 +569,9 @@
                   <span class="channel-label">WhatsApp</span>
                   <span class="channel-value">+62 858-8971-7020</span>
                 </div>
+                <svg class="channel-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path><path d="M7 7h10v10"></path>
+                </svg>
               </a>
             </li>
 
@@ -364,6 +588,9 @@
                   <span class="channel-label">LinkedIn</span>
                   <span class="channel-value">linkedin.com/in/ghilbani</span>
                 </div>
+                <svg class="channel-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path><path d="M7 7h10v10"></path>
+                </svg>
               </a>
             </li>
 
@@ -379,25 +606,28 @@
                   <span class="channel-label">GitHub</span>
                   <span class="channel-value">github.com/Gilban907</span>
                 </div>
+                <svg class="channel-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path><path d="M7 7h10v10"></path>
+                </svg>
               </a>
             </li>
           </ul>
         </div>
 
         <!-- WhatsApp Interactive Form -->
-        <div class="kontak-form-card">
-          <h3 class="kontak-form-title">Kirim Pesan Cepat</h3>
-          <p class="kontak-form-subtitle">Isi formulir di bawah ini untuk langsung terhubung ke WhatsApp saya dengan draf pesan otomatis.</p>
-          
+        <div class="contact-form-card">
+          <h3 class="contact-form-title">Kirim Pesan Cepat</h3>
+          <p class="contact-form-subtitle">Isi formulir di bawah ini untuk langsung terhubung ke WhatsApp saya dengan draf pesan otomatis.</p>
+
           <form id="whatsapp-form" class="whatsapp-form" novalidate>
             <div class="form-group">
               <label for="sender-name" class="form-label">Nama Anda</label>
-              <input type="text" id="sender-name" class="form-input" placeholder="Contoh: Budi Pratama" required>
+              <input type="text" id="sender-name" class="form-input" placeholder="Contoh: Budi Pratama" required autocomplete="name">
             </div>
 
             <div class="form-group">
               <label for="sender-email" class="form-label">Alamat Email</label>
-              <input type="email" id="sender-email" class="form-input" placeholder="Contoh: budi@perusahaan.com" required>
+              <input type="email" id="sender-email" class="form-input" placeholder="Contoh: budi@perusahaan.com" required autocomplete="email">
             </div>
 
             <div class="form-group">
@@ -416,12 +646,13 @@
               </svg>
               Kirim via WhatsApp
             </button>
-            <p class="form-notice" id="form-feedback"></p>
+            <p class="form-notice" id="form-feedback" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
     </div>
   </section>
+  </main>
 
   <!-- =========================================================
        FOOTER
@@ -430,25 +661,30 @@
     <div class="container footer-container">
       <div class="footer-top">
         <div class="footer-brand">
-          <p class="footer-name">Faqihudin Ghilbani Akhmad</p>
-          <p class="footer-role">Fresh Graduate Teknik Informatika | Telkom University</p>
+          <a href="#hero" class="footer-name">Faqihudin Ghilbani Akhmad</a>
+          <p class="footer-role">Fresh Graduate Teknik Informatika · Telkom University</p>
         </div>
 
-        <div class="footer-cta">
-          <a href="cv/CV-Faqihudin-Ghilbani-Akhmad.pdf" download="CV-Faqihudin-Ghilbani-Akhmad.pdf" class="btn btn-secondary btn-sm">Download CV</a>
+        <div class="footer-links">
+          <a href="cv/CV-Faqihudin-Ghilbani-Akhmad.pdf" download="CV-Faqihudin-Ghilbani-Akhmad" class="footer-link">CV Indonesia ↓</a>
+          <a href="cv/CV Eng-Faqihudin-Ghilbani-Akhmad.pdf" download="CV-Eng-Faqihudin-Ghilbani-Akhmad" class="footer-link">CV English ↓</a>
+          <a href="#hero" class="footer-link">Kembali ke atas ↑</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p class="footer-copyright">
-          &copy; 2026 Faqihudin Ghilbani Akhmad. Seluruh hak cipta dilindungi.
-        </p>
-        <p class="footer-location">
-          Karawang, Jawa Barat, Indonesia
-        </p>
+        <p class="footer-copyright">&copy; 2026 Faqihudin Ghilbani Akhmad. Seluruh hak cipta dilindungi.</p>
+        <p class="footer-location">Karawang, Jawa Barat, Indonesia</p>
       </div>
     </div>
   </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" id="to-top" type="button" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path><path d="m5 12 7-7 7 7"></path>
+    </svg>
+  </button>
 
   <!-- Script JS Murni -->
   <script src="script.js"></script>

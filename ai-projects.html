@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>AI Project — Faqihudin Ghilbani Akhmad</title>
+  <meta name="description" content="Kumpulan eksperimen visual dan simulasi 3D interaktif berbasis HTML yang dibuat dengan bantuan AI: Alpenglow, Hirosaki Castle, dan Tideward.">
+  <meta name="author" content="Faqihudin Ghilbani Akhmad">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="canonical" href="https://website-portofolio-eosin.vercel.app/ai-projects.html">
+
+  <!-- Open Graph / Meta Sosial -->
+  <meta property="og:title" content="AI Project — Faqihudin Ghilbani Akhmad">
+  <meta property="og:description" content="Kumpulan karya visual dan simulasi 3D interaktif yang dibuat dengan bantuan AI dan berjalan langsung di browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://website-portofolio-eosin.vercel.app/ai-projects.html">
+  <meta property="og:image" content="https://website-portofolio-eosin.vercel.app/assets/ai-alpenglow.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts: Fraunces (Editorial Serif), Inter (Sans), JetBrains Mono (Meta) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="ai-page">
+
+  <a href="#main" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- =========================================================
+       1. NAVBAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-mark" aria-hidden="true">FG</span>
+        <span class="brand-text">Faqihudin Ghilbani<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html#tentang" class="nav-link"><span class="nav-num" aria-hidden="true">01</span>Tentang</a></li>
+          <li><a href="index.html#project" class="nav-link"><span class="nav-num" aria-hidden="true">02</span>Project</a></li>
+          <li><a href="index.html#pengalaman" class="nav-link"><span class="nav-num" aria-hidden="true">03</span>Pengalaman</a></li>
+          <li><a href="index.html#kontak" class="nav-link"><span class="nav-num" aria-hidden="true">04</span>Kontak</a></li>
+          <li><a href="ai-projects.html" class="nav-link nav-link-ai active" aria-current="page">AI Project</a></li>
+        </ul>
+        <a href="index.html#kontak" class="btn btn-primary btn-sm nav-cta">Hubungi Saya</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+  <!-- =========================================================
+       2. HEADER HALAMAN AI PROJECT
+       ========================================================= -->
+  <section class="ai-hero" id="ai-overview">
+    <div class="container">
+      <div class="ai-hero-grid">
+        <div class="ai-hero-content">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Eksperimen AI</p>
+          <h1 class="ai-hero-title">AI Project</h1>
+          <p class="ai-hero-desc">
+            Kumpulan karya visual dan simulasi 3D interaktif yang dibuat dengan bantuan AI dan berjalan langsung di browser — mulai dari lukisan cat minyak prosedural hingga diorama voxel WebGL yang hidup.
+          </p>
+          <div class="ai-hero-actions">
+            <a href="index.html" class="btn btn-primary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5"></path>
+                <path d="m12 19-7-7 7-7"></path>
+              </svg>
+              Kembali ke Beranda
+            </a>
+            <a href="#daftar-project" class="btn btn-secondary">Jelajahi Karya</a>
+          </div>
+        </div>
+
+        <aside class="ai-hero-index" aria-label="Indeks eksperimen">
+          <p class="ai-index-label">Indeks Eksperimen</p>
+          <ol class="ai-index-list">
+            <li>
+              <span class="ai-index-num">01</span>
+              <span class="ai-index-meta">
+                <strong>Alpenglow</strong>
+                <em>Canvas 2D · Offline-ready</em>
+              </span>
+            </li>
+            <li>
+              <span class="ai-index-num">02</span>
+              <span class="ai-index-meta">
+                <strong>Hirosaki Castle</strong>
+                <em>WebGL 2 · Three.js CDN</em>
+              </span>
+            </li>
+            <li>
+              <span class="ai-index-num">03</span>
+              <span class="ai-index-meta">
+                <strong>Tideward</strong>
+                <em>WebGL 2 · Offline-ready</em>
+              </span>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. DAFTAR PROJECT AI
+       ========================================================= -->
+  <section class="section ai-projects-section" id="daftar-project">
+    <div class="container">
+      <header class="section-head">
+        <span class="section-index" aria-hidden="true">01</span>
+        <div class="section-head-text">
+          <span class="section-tag">Karya Interaktif</span>
+          <h2 class="section-title">Tiga Eksperimen, Satu Browser</h2>
+          <p class="section-intro">
+            Setiap project adalah file HTML mandiri. Buka di tab baru untuk performa WebGL maksimal dan tampilan asli tanpa terpotong, atau gunakan pratinjau cepat langsung di halaman ini.
+          </p>
+        </div>
+      </header>
+
+      <div class="ai-grid">
+        <!-- Project AI 1: Alpenglow -->
+        <article class="ai-card">
+          <div class="ai-card-media">
+            <img src="assets/ai-alpenglow.webp" alt="Preview lukisan cat minyak prosedural Alpenglow dengan pegunungan, danau, dan pepohonan" class="ai-card-image" width="1200" height="800" loading="lazy">
+            <span class="ai-card-index" aria-hidden="true">01</span>
+          </div>
+          <div class="ai-card-body">
+            <div class="ai-card-heading">
+              <h3 class="ai-card-title">Alpenglow</h3>
+              <p class="ai-card-subtitle">An Oil Painting in Motion</p>
+            </div>
+
+            <p class="ai-card-desc">
+              Lukisan lanskap cat minyak prosedural (1500×1000) yang dilukis sapuan demi sapuan secara live di browser, dilengkapi timeline interaktif, kontrol tempo ½×–8×, Clean View, dan ekspor PNG.
+            </p>
+
+            <div class="ai-card-tags" aria-label="Fitur dan teknologi">
+              <span class="tech-tag">Canvas 2D</span>
+              <span class="tech-tag">Procedural Art</span>
+              <span class="tech-tag">Timeline Interaktif</span>
+              <span class="tech-tag">Offline Ready</span>
+            </div>
+
+            <p class="ai-card-req">
+              <span class="ai-req-label">Kebutuhan</span>
+              Offline-ready — seluruh kode dan aset tertanam dalam satu file HTML.
+            </p>
+
+            <div class="ai-card-actions">
+              <a href="ai-projects/alpenglow.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Buka Project
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm ai-preview-btn" data-preview="ai-projects/alpenglow.html" data-title="Alpenglow — An Oil Painting in Motion">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                Pratinjau
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project AI 2: Hirosaki Castle -->
+        <article class="ai-card">
+          <div class="ai-card-media">
+            <img src="assets/ai-hirosaki-castle.webp" alt="Preview diorama voxel Kastil Hirosaki dengan bunga sakura dan Gunung Iwaki" class="ai-card-image" width="1200" height="750" loading="lazy">
+            <span class="ai-card-index" aria-hidden="true">02</span>
+          </div>
+          <div class="ai-card-body">
+            <div class="ai-card-heading">
+              <h3 class="ai-card-title">Hirosaki Castle <span class="ai-card-kanji" lang="ja">弘前城</span></h3>
+              <p class="ai-card-subtitle">Four Seasons in Voxels</p>
+            </div>
+
+            <p class="ai-card-desc">
+              Diorama 3D voxel interaktif Kastil Hirosaki di Aomori, Jepang dengan 4 musim, 4 waktu pencahayaan (16 suasana), 5 preset kamera, mode breeze, dan auto-orbit.
+            </p>
+
+            <div class="ai-card-tags" aria-label="Fitur dan teknologi">
+              <span class="tech-tag">Three.js 0.170</span>
+              <span class="tech-tag">WebGL 2</span>
+              <span class="tech-tag">Voxel 3D</span>
+              <span class="tech-tag">Butuh Internet (CDN)</span>
+            </div>
+
+            <p class="ai-card-req">
+              <span class="ai-req-label">Kebutuhan</span>
+              WebGL 2 · butuh internet — memuat Three.js 0.170.0 dari CDN jsDelivr.
+            </p>
+
+            <div class="ai-card-actions">
+              <a href="ai-projects/hirosaki-castle.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Buka Project
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm ai-preview-btn" data-preview="ai-projects/hirosaki-castle.html" data-title="Hirosaki Castle (弘前城) — Four Seasons in Voxels">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                Pratinjau
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project AI 3: Tideward -->
+        <article class="ai-card">
+          <div class="ai-card-media">
+            <img src="assets/ai-tideward.webp" alt="Preview diorama voxel mercusuar Tideward di atas tebing dengan lautan berombak saat golden hour" class="ai-card-image" width="1200" height="750" loading="lazy">
+            <span class="ai-card-index" aria-hidden="true">03</span>
+          </div>
+          <div class="ai-card-body">
+            <div class="ai-card-heading">
+              <h3 class="ai-card-title">Tideward</h3>
+              <p class="ai-card-subtitle">The Keeper's Light</p>
+            </div>
+
+            <p class="ai-card-desc">
+              Diorama 3D voxel mercusuar hidup dengan lautan berombak, cahaya beacon berputar, perahu dayung, burung camar, 3 suasana waktu, 4 sudut pandang, ambient sound Web Audio, dan snapshot PNG.
+            </p>
+
+            <div class="ai-card-tags" aria-label="Fitur dan teknologi">
+              <span class="tech-tag">Three.js r160</span>
+              <span class="tech-tag">WebGL 2</span>
+              <span class="tech-tag">Web Audio API</span>
+              <span class="tech-tag">Offline Ready</span>
+            </div>
+
+            <p class="ai-card-req">
+              <span class="ai-req-label">Kebutuhan</span>
+              WebGL 2 · offline-ready — Three.js r160 tertanam di dalam file HTML.
+            </p>
+
+            <div class="ai-card-actions">
+              <a href="ai-projects/tideward.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Buka Project
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm ai-preview-btn" data-preview="ai-projects/tideward.html" data-title="Tideward — The Keeper's Light">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                Pratinjau
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Catatan teknis -->
+      <div class="ai-note">
+        <span class="ai-note-tag">Catatan Teknis</span>
+        <p class="ai-note-text">
+          Semua project berjalan langsung di browser tanpa server khusus. Project WebGL 2 optimal di browser desktop modern (Chrome, Edge, Firefox, atau Safari) dengan hardware acceleration aktif. <strong>Hirosaki Castle</strong> memuat Three.js 0.170.0 dari CDN jsDelivr sehingga membutuhkan koneksi internet, sedangkan <strong>Alpenglow</strong> dan <strong>Tideward</strong> dapat dijalankan offline. Untuk performa grafis terbaik, gunakan tombol <em>Buka Project</em> di tab baru.
+        </p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- =========================================================
+       4. FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-name">Faqihudin Ghilbani Akhmad</a>
+          <p class="footer-role">Fresh Graduate Teknik Informatika · Telkom University</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html" class="footer-link">Beranda</a>
+          <a href="index.html#project" class="footer-link">Project</a>
+          <a href="index.html#kontak" class="footer-link">Kontak</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Faqihudin Ghilbani Akhmad. Seluruh hak cipta dilindungi.</p>
+        <p class="footer-location">Karawang, Jawa Barat, Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" id="to-top" type="button" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path><path d="m5 12 7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <!-- =========================================================
+       MODAL PRATINJAU PROJECT (iframe dibuat saat diklik)
+       ========================================================= -->
+  <div class="preview-modal" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="preview-title" aria-hidden="true" hidden>
+    <div class="preview-backdrop" data-preview-backdrop></div>
+    <div class="preview-dialog" role="document">
+      <div class="preview-header">
+        <p class="preview-title" id="preview-title" data-preview-title>Pratinjau Project</p>
+        <div class="preview-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="preview-open-link" data-preview-open>
+            <span class="preview-open-long">Buka di Tab Baru</span>
+            <span class="preview-open-short">Tab Baru</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+          <button type="button" class="preview-close" data-preview-close aria-label="Tutup pratinjau">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="preview-body">
+        <div class="preview-loading" data-preview-loading>
+          <span class="preview-spinner" aria-hidden="true"></span>
+          <span>Memuat pratinjau…</span>
+        </div>
+        <div class="preview-mount" data-preview-mount></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script JS Murni -->
+  <script src="script.js"></script>
+</body>
+</html>
